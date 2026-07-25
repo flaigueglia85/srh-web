@@ -9,6 +9,7 @@ export default function Footer() {
       </div>
       <p>Fast runs. Wild heroes. One more match.</p>
       <div className="footer-links">
+        <Link to="/download">Download</Link>
         <Link to="/privacy">Privacy Policy</Link>
         <a href="mailto:fmginteractivestudio@gmail.com">Contact</a>
       </div>

@@ -10,6 +10,7 @@ export default function Header() {
 
       <nav>
         <NavLink to="/">Home</NavLink>
+        <NavLink to="/download">Download</NavLink>
         <NavLink to="/privacy">Privacy</NavLink>
       </nav>
     </header>

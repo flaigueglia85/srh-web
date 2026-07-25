@@ -45,9 +45,7 @@ export default function LandingPage() {
               <a className="button button-primary" href="#game">
                 Discover the game
               </a>
-              <a className="button button-ghost" href="#coming-soon">
-                Coming soon
-              </a>
+              <a className="button button-ghost" href="/download">Download Android</a>
             </div>
 
             <div className="mini-stats">
